@@ -1,0 +1,19 @@
+version: "3.1.1"
+display_name: "保标·工程招采天眼"
+display_name_en: "Engineering Procurement Radar"
+short_description: "检索工程招标采购公告，覆盖房建、市政、水利、电力及专业工程"
+description: "检索全国工程建设招标采购公告、采购意向和中标结果，按地区、工程类别、主体、关键词、金额与公告阶段筛选，提取资格条件、项目节点和原文链接。默认近30天先看首页，不将关键词命中直接认定为商机或投标资格。"
+default_prompt: "使用 $engineering-procurement-radar 检索工程招采信息，默认近30天先看首页，按地区和工程类别筛选，整理项目范围、预算口径、资质条件、关键节点和原文链接，并标注待核验项。"
+examples_zh:
+  - "查近30天全国房建和市政工程招标公告，先看首页，整理地点、预算口径、资质要求、截止时间和原文链接。"
+  - "筛选江苏近30天水利、电力及机电安装工程采购项目，区分招标公告、采购意向、更正和中标结果。"
+  - "从这批公告中筛选道路改造施工项目，说明纳入或排除理由，并将项目关联和资格缺口标为待核验。"
+examples_en:
+  - "Find nationwide building and municipal works tenders from the past 30 days; show location, budget basis, eligibility, deadlines, and source links."
+  - "Screen recent water, power, and MEP procurement notices in Jiangsu, distinguishing tenders, procurement intentions, amendments, and awards."
+  - "Filter these notices for road-renovation construction, explain inclusion or exclusion, and flag uncertain project links or eligibility gaps."
+
+interface:
+  display_name: "保标·工程招采天眼"
+  short_description: "检索工程招标采购公告，覆盖房建、市政、水利、电力及专业工程"
+  default_prompt: "使用 $engineering-procurement-radar 检索工程招采信息，默认近30天先看首页，按地区和工程类别筛选，整理项目范围、预算口径、资质条件、关键节点和原文链接，并标注待核验项。"
